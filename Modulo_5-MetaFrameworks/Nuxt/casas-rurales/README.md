@@ -1,75 +1,22 @@
-# Nuxt Minimal Starter
+# Casas Rurales - Nuxt
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+Utilizando el mock de "api-server" se ha implementado la aplicación en Nuxt de un portal de alquiler de casas rurales con las siguientes características.
 
-## Setup
+## Requisitos cumplidos
 
-Make sure to install dependencies:
+- Pantalla inicial con listado de casas.
+- Pantalla de detalle de la casa rural seleccionada.
+- Aplicación navegable entre ambas pantallas.
 
-```bash
-# npm
-npm install
+## Opcionales
 
-# pnpm
-pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
-```
+- Optimización de imágenes mediante Nuxt Image.
 
 ## Development Server
 
-Start the development server on `http://localhost:3000`:
+El servidor de desarrollo funciona en `http://localhost:3000`
 
 ```bash
 # npm
 npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
 ```
-
-## Production
-
-Build the application for production:
-
-```bash
-# npm
-npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
