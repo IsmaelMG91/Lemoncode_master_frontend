@@ -1,4 +1,4 @@
-# Casas Rurales - Nuxt
+# Casas Rurales - Next
 
 Utilizando el mock de "api-server" se ha implementado la aplicación en Nuxt de un portal de alquiler de casas rurales con las siguientes características.
 
