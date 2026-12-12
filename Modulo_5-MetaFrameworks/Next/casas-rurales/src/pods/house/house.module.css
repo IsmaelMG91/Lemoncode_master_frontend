@@ -1,0 +1,58 @@
+.img {
+  border-radius: 8px;
+  width: 50%;
+  height: auto;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.span {
+  font-weight: normal;
+  font-size: medium;
+}
+
+.card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+}
+
+.houseTitle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.housePresentation {
+  display: flex;
+  padding: 1rem 0;
+}
+
+.houseData {
+  margin: 0.5rem;
+  padding: 0 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  justify-content: space-around;
+}
+
+.card * {
+  margin: 0;
+}
+
+.houseReview {
+  border: 1px outset black;
+  border-radius: 8px;
+  margin: 0.5rem 0;
+  padding: 0.5rem;
+}
+
+.houseReview > * {
+  margin: 0.5rem 0;
+}
